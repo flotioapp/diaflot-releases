@@ -1,8 +1,8 @@
-version: 1.8.2
+version: 1.9.0
 files:
   - url: Diaflot-Instalar.exe
-    sha512: wvBJc7fZjnbSFBZn8RNEFNzQxCzdW+xYGuUNfk6fxiE5jLESyldpooN1+DPYr476/cTkv7MNjWOp5IrL6Dm16Q==
-    size: 82085877
+    sha512: jzSShmecVqNIGLiSEa04ptu+HIuwQflu75mjnMnIYFzfIV+Y6R26iuOji2SBygNsfTCceXcjEN2Ca1rfrlb4wg==
+    size: 82094066
 path: Diaflot-Instalar.exe
-sha512: wvBJc7fZjnbSFBZn8RNEFNzQxCzdW+xYGuUNfk6fxiE5jLESyldpooN1+DPYr476/cTkv7MNjWOp5IrL6Dm16Q==
-releaseDate: '2026-12-03T10:42:40.275Z'
+sha512: jzSShmecVqNIGLiSEa04ptu+HIuwQflu75mjnMnIYFzfIV+Y6R26iuOji2SBygNsfTCceXcjEN2Ca1rfrlb4wg==
+releaseDate: '2026-12-04T00:33:08.953Z'
